@@ -1,0 +1,22 @@
+/* centers whole app */
+.App {
+  text-align: center;
+  padding: 30px;
+  background-color: #f9f9ff;
+  min-height: 100vh;
+}
+
+/* style for heading */
+.title {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* style for image */
+.my-image {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
